@@ -1,0 +1,19 @@
+{
+  "name": "CultivationGame.Presentation",
+  "rootNamespace": "CultivationGame.Presentation",
+  "references": [
+    "CultivationGame.Domain",
+    "CultivationGame.Infrastructure",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "maps": [
+    {
+      "mapId": "tainangu_outskirts",
+      "displayName": "太南谷外围",
+      "recommendedRealmIndex": 0,
+      "baseAlertGain": 9,
+      "baseLootValue": 28,
+      "extractionDifficulty": 18
+    },
+    {
+      "mapId": "blood_forbidden_outskirts",
+      "displayName": "血色禁地外围",
+      "recommendedRealmIndex": 3,
+      "baseAlertGain": 15,
+      "baseLootValue": 60,
+      "extractionDifficulty": 35
+    }
+  ]
+}

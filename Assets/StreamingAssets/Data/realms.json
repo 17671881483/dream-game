@@ -1,0 +1,8 @@
+{
+  "realms": [
+    { "name": "炼气一层", "requiredCultivation": 80, "spiritStoneCost": 10, "spiritQiCost": 20, "baseSuccessRate": 95 },
+    { "name": "炼气二层", "requiredCultivation": 180, "spiritStoneCost": 18, "spiritQiCost": 40, "baseSuccessRate": 90 },
+    { "name": "炼气三层", "requiredCultivation": 320, "spiritStoneCost": 26, "spiritQiCost": 70, "baseSuccessRate": 86 },
+    { "name": "筑基初期", "requiredCultivation": 4500, "spiritStoneCost": 380, "spiritQiCost": 1000, "baseSuccessRate": 35 }
+  ]
+}
